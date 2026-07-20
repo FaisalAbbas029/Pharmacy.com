@@ -1,0 +1,93 @@
+.navbar{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content:center ;
+    position: fixed;
+    z-index: 10;;
+}
+
+/* contact ul  */
+.navbar .contact-ul{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    color:white;
+}
+.navbar .contact-ul h5{
+    display: inline-block;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 550;
+}
+
+
+/* logo ul  */
+.navbar .logo-ul{
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar .logo-ul .logo-text{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.navbar ul li{
+    list-style: none;
+}
+
+.navbar .logo-ul li button {
+border: transparent;
+background-color: transparent;
+margin:0 10px;
+color: #717171;
+font-size: 16px;
+}
+
+.navbar .logo-ul .logo-text .logo{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    margin: 0 5px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.navbar .logo-ul .logo-text .text p{
+    color: #717171;
+}
+.navbar .logo-ul .searchbar{
+    width: 50%;
+}
+.navbar .logo-ul .searchbar input{
+    width: 100%;
+    padding: 10px 16px;
+    border: transparent;
+    border-radius: 10px;
+    background: whitesmoke;
+}
+ /* links ul  */
+.navbar .links-ul{
+    width: 100%;
+    padding: 20px 0;
+    background-color: white;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    border-top: 1px solid #7171713d;
+    border-bottom: 1px solid #7171713d;
+    box-shadow: 1px 1px 50px #717182;
+}
+
+.navbar .links-ul li a{
+    color: #717182;
+}

@@ -1,0 +1,10 @@
+{
+  "name": "pharmacy-root",
+  "private": true,
+  "scripts": {
+    "dev": "cd pharmacy && npm run dev",
+    "build": "cd pharmacy && npm run build",
+    "lint": "cd pharmacy && npm run lint",
+    "preview": "cd pharmacy && npm run preview"
+  }
+}

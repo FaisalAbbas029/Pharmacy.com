@@ -1,0 +1,97 @@
+.section-1{
+    width: 100%;
+    height:auto;
+    text-align: center;
+    
+}
+.section-1 h1{
+    font-size: 40px;
+    margin: 15px 0;
+}
+.section-1 p{
+    color: #717182;
+    margin-bottom:20px ;
+}
+
+.section-1  .box-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.section-1 .box-container .box{
+    background-color: #7171713d;
+    border-radius: 25px;
+    text-align: start;
+    width: 300px;
+    padding-bottom: 30px;
+    height:auto;
+}
+.section-1 .box-container .box p{
+    font-size: 14px;
+    padding: 5px;
+    text-align: center;
+    color: white;
+    border-radius: 15px  15px 0 0;
+    background:linear-gradient( to right, yellow, orange) ;
+}
+
+.section-1 .box-container .box img{
+    width: 100%;
+    object-fit: cover;
+    object-position:center;
+}
+
+.section-1 .box-container .box button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right,yellow, orange);
+    text-align: center;
+    padding: 10px 100px;
+    margin: 0 auto;
+    color: white;
+    border: transparent;
+    background-color: transparent;
+    border-radius: 10px;
+}
+.section-1 .box-container .box p{
+    font-size: 14px;
+}
+
+.section-1 .box-container .box h6{
+    font-size: 14px;
+    padding: 0px 10px;
+    font-weight: 500;
+}
+.section-1 .box-container .box h3{
+    font-size: 16px;
+        padding: 0px 10px;
+    margin:5px 0;
+}
+.section-1 .box-container .box h5{
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0px 10px;
+    margin-bottom: 12px;
+    color: #717182;
+    
+}
+.section-1 .box-container .box .price{
+    font-size: 14px;
+    display: flex;
+        padding: 0px 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+.section-1 .box-container .box .price h1{
+    font-size: 18px;
+}
+.section-1 .box-container .box .price h2{
+    font-size: 12px;
+    color: green;
+}
+
+

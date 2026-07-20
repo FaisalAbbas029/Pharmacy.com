@@ -1,0 +1,86 @@
+.offer{
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+.offer-1{
+    width:30%;
+    border-radius: 15px;
+    background:linear-gradient(blue, white);
+}
+.offer-2{
+    width:30%;
+    border-radius: 15px;
+    background:linear-gradient(green, white);
+}
+.offer-3{
+    width:30%;
+    border-radius: 15px;
+    background:linear-gradient(blueviolet, white);
+}
+.offer h1{
+    margin: 50px 0 30px 0;
+}
+
+.offer .offer-wraper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.offer-1 .upper{
+    padding: 30px;
+    color: white;
+    border-top-left-radius: 15px;
+    border-top-right-radius:15px ;
+}
+.offer-2 .upper{
+    padding: 30px;
+    color: white;
+        border-top-left-radius: 15px;
+    border-top-right-radius:15px ;
+}
+.offer-3 .upper{
+    padding: 30px;
+    color: white;
+        border-top-left-radius: 15px;
+    border-top-right-radius:15px ;
+}
+
+.offer .lower{
+    padding: 30px;
+}
+
+/* offer check  */
+
+.offer .offer-check{
+    padding: 20px;
+    margin: 50px 0;
+    border-radius: 15px;
+    background-color: whitesmoke;
+}
+
+.offer .offer-check h1{
+    font-size: 30px;
+    font-weight: 500;
+}
+.offer .offer-check p{
+    color: #717182;
+    margin-bottom: 20px;
+}
+
+.offer .offer-check button{
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid #717182;
+}
+
+.offer .offer-check .btn1{
+    color: white;
+    margin-right: 20px;
+    background: #717182;
+}
+
+.offer .offer-check .btn2{
+    color: #717182;
+    background: white;
+}
